@@ -1,0 +1,57 @@
+# FOOD שאבעס — Generative Engine Optimization Map
+
+> A מזון ומסעדנות business.
+
+---
+
+## Pages
+
+### דף הבית
+https://food-0d8a3981.zappy5.app
+גלו אוכל מוכן לשבת משלוח ברמה גבוהה. מוצרים לשבת אונליין עם איכות מעולה ושירות אישי. הזמנת אוכל לשבת קודש בקלות.
+
+### המוצרים שלנו
+https://food-0d8a3981.zappy5.app/services
+גלו את מבחר המוצרים לשבת אונליין שלנו. אוכל מוכן איכותי, מנות מסורתיות ומודרניות להזמנת אוכל לשבת קודש מושלמת.
+
+### אודות
+https://food-0d8a3981.zappy5.app/about
+הכירו את FOOD שאבעס - המקור שלכם לאוכל מוכן לשבת משלוח איכותי. מסורת קולינרית עשירה ומחויבות למצוינות.
+
+### צור קשר
+https://food-0d8a3981.zappy5.app/contact
+צרו קשר עם FOOD שאבעס להזמנת אוכל לשבת קודש. אנחנו כאן לענות על כל שאלה ולעזור לכם לבחור את המוצרים לשבת אונליין המושלמים.
+
+## Legal & Policy
+
+### Privacy Policy
+https://food-0d8a3981.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://food-0d8a3981.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://food-0d8a3981.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About FOOD שאבעס
+FOOD שאבעס is a business in the מזון ומסעדנות industry.
+
+## Target Audience
+כל יהודי באשר הוא
+
+## Industry
+מזון ומסעדנות
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://food-0d8a3981.zappy5.app/sitemap.xml
+- **Robots.txt**: https://food-0d8a3981.zappy5.app/robots.txt
